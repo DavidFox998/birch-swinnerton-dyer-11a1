@@ -10,4 +10,4 @@ require mathlib from git
 @[default_target]
 lean_lib Towers where
   srcDir := "."
-  globs := #[.one `Towers, .one `Descent11Cert]
+  globs := #[.one `Towers, .one `Descent11Cert, .one `OmegaCert11A1]
